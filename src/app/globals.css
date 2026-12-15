@@ -1,26 +1,63 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--surface: #f6f1e7;
+	--dark: #171213;
+	--white: #fff9f9;
+	--subtle: #555950;
+	--subtle-2: #cfc7b8;
+	--primary-light: #453a49;
+	--primary-dark: #191d32;
+	--primary-accent: #ffbd00;
+	--primary-middle: #282f44;
+
+	--border-subtle: #ada795;
+	--fill-subtle: #ebe3d4;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+	--font-sans: var(--font-space-sans);
+	--font-agency-fb: var(--font-agency-fb);
+	--font-fira-code: var(--font-fira-code);
+	--font-caveat: var(--font-caveat);
+
+	--color-surface: var(--surface);
+	--color-dark: var(--dark);
+	--color-white: var(--white);
+	--color-subtle: var(--subtle);
+	--color-subtle-2: var(--subtle-2);
+	--color-primary-light: var(--primary-light);
+	--color-primary-dark: var(--primary-dark);
+	--color-primary-accent: var(--primary-accent);
+	--color-primary-middle: var(--primary-middle);
+	--color-border-subtle: var(--border-subtle);
+	--color-fill-subtle: var(--fill-subtle);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	font-family: var(--font-sans), sans-serif;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+	display: none;
+}
+
+html,
+body {
+	overflow: auto;
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+	display: none;
+}
+
+.no-scrollbar {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
 }
